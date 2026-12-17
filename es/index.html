@@ -983,6 +983,19 @@
     .page-top { margin-top: 88px; }
     @media (max-width: 1080px) { .page-top { margin-top: 64px; } }
     .audience-band h1 { display: block; font-size: 1.6rem; line-height: 1.3; font-family: inherit; color: inherit; margin: 0; }
+
+    #podcast-teaser { padding: 72px 5%; background: var(--light, #f4f7fb); }
+    #podcast-teaser .pt { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; background: #0d1b2a; border-radius: 18px; padding: 34px; color: #fff; }
+    #podcast-teaser .pt img { display: block; width: 100%; height: auto; border-radius: 12px; }
+    #podcast-teaser .section-label { color: #5fd0da; }
+    #podcast-teaser .section-title { color: #fff; margin-bottom: 12px; }
+    #podcast-teaser p { color: rgba(255,255,255,.85); line-height: 1.65; margin: 0 0 14px; }
+    #podcast-teaser .pt-badge { display: inline-block; border: 1px solid #e8b54a; color: #e8b54a; border-radius: 999px; padding: 4px 12px; font-size: .78rem; font-weight: 700; margin-bottom: 18px; }
+    #podcast-teaser .pt-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+    #podcast-teaser .pt-cta a { display: inline-flex; padding: 11px 22px; border-radius: 8px; font-weight: 600; font-size: .92rem; text-decoration: none; }
+    #podcast-teaser .pt-cta a.g { background: #e8b54a; color: #0d1b2a; }
+    #podcast-teaser .pt-cta a.o { border: 1.5px solid rgba(255,255,255,.45); color: #fff; }
+    @media (max-width: 860px) { #podcast-teaser .pt { grid-template-columns: 1fr; padding: 22px; gap: 22px; } }
     @media (max-width: 860px) { #insights-teaser .it-grid { grid-template-columns: 1fr; } }
 /* EMAIL SIGNUP (B2) */
 .su{background:#0d1b2a;color:#fff;border-radius:16px;padding:30px 32px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
@@ -1106,7 +1119,8 @@
     <li><a href="/es/consultoria/">Consultoría</a></li>
     <li><a href="/es/resultados/">Resultados</a></li>
     <li><a href="/es/articulos/">Artículos</a></li>
-    <li><a href="/es/conferencias/">Conferencias</a><a href="/es/podcast/">Podcaster</a></li>
+    <li><a href="/es/conferencias/">Conferencias</a></li>
+    <li><a href="/es/podcast/">Podcaster</a></li>
     <li><a href="#contact">Contacto</a></li>
     <li><a class="lang-switch" href="/" hreflang="en" lang="en" title="View in English">EN</a></li>
   </ul>
@@ -1351,9 +1365,16 @@
   </div>
 </section>
 
+<!-- PODCAST TEASER -->
+<section id="podcast-teaser"><div class="section-inner"><div class="pt">
+  <a href="/es/podcast/"><img src="/assets/podcast/cover-es.jpg" alt="Excelencia desde Adentro, Temporada 1 con JC Munguía" width="1280" height="720" loading="lazy" /></a>
+  <div><p class="section-label">Podcaster</p><h2 class="section-title">Excelencia desde Adentro</h2><span class="pt-badge">Temporada 1 · IA que nos mantiene humanos · Enero de 2027</span><p>Mi nuevo podcast, donde se encuentran el trabajo, la IA y la calma interior. Una herramienta práctica por episodio, la investigación que la respalda y una meditación breve que lo acompaña, en español y en inglés.</p>
+  <div class="pt-cta"><a class="g" href="/es/podcast/">Conoce el podcast</a><a class="o" href="/es/podcast/#teaser">Ver el adelanto</a></div></div>
+</div></div></section>
+
 <!-- SIGNUP -->
 <section id="signup"><div class="section-inner"><div class="su" id="subscribe">
-  <div><h2>Herramientas prácticas de CX y operaciones, en tu correo</h2><p>Únete a mi lista y recibe:</p><ul><li><b>Gratis ahora:</b> el checklist de KPIs IA vs. agente (PDF), en tu correo de bienvenida</li><li>Las nuevas ediciones del newsletter, cada una con una herramienta que puedes usar de inmediato</li><li>Plantillas y listas de verificación de mis kits de Lean Six Sigma y CX</li><li>Invitaciones anticipadas a conferencias y al podcast Excelencia desde Adentro</li></ul></div>
+  <div><h2>Herramientas prácticas de CX y operaciones, en tu correo</h2><p>Únete a mi lista y recibe:</p><ul><li><b>Gratis ahora:</b> el checklist de KPIs IA vs. agente (PDF), en tu correo de bienvenida</li><li><b>Llega en enero de 2027:</b> mi podcast <i>Excelencia desde Adentro</i>. Te aviso el día que salga la Temporada 1</li><li>Las nuevas ediciones del newsletter, cada una con una herramienta que puedes usar de inmediato</li><li>Plantillas y listas de verificación de mis kits de Lean Six Sigma y CX</li></ul></div>
   <form class="su-form" data-action="https://assets.mailerlite.com/jsonp/2767359/forms/203174839449551919/subscribe" data-done="¡Casi listo! Revisa tu correo y confirma tu suscripción. ¿No llegó? Busca en spam, correo no deseado o promociones y marca contact@jcmunguia.com como remitente seguro." data-err="Algo salió mal. Inténtalo de nuevo o escribe a contact@jcmunguia.com." data-draft="Solo vista previa: el formulario aún no está conectado." data-where="home" novalidate>
     <div class="row"><input type="text" name="fields[name]" placeholder="Nombre" autocomplete="given-name" aria-label="Nombre" /><input type="email" name="fields[email]" placeholder="Correo electrónico" autocomplete="email" aria-label="Correo electrónico" required /></div>
     <label class="ok"><input type="checkbox" required /> <span>Acepto recibir correos de Juan Carlos Munguía. Puedo darme de baja en cualquier momento. Consulta el <a href="/es/aviso-de-privacidad/">aviso de privacidad</a>.</span></label>
