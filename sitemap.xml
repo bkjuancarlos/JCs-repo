@@ -155,4 +155,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://jcmunguia.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://jcmunguia.com/es/aviso-de-privacidad/"/>
   </url>
+  <url>
+    <loc>https://jcmunguia.com/podcast/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jcmunguia.com/podcast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jcmunguia.com/es/podcast/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jcmunguia.com/es/podcast/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jcmunguia.com/podcast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jcmunguia.com/es/podcast/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
